@@ -20,13 +20,13 @@ export const TIMELINE = [
     when: "now",
     mark: "B",
     title: "Başkent University",
-    text: "I'm a 3rd-year Computer Engineering undergraduate at Başkent University. I build low-level tools in C and data and machine learning projects in Python.",
+    text: "I'm a 3rd-year Computer Engineering undergraduate at Başkent University. I build deep learning, machine learning and computer vision projects in Python.",
   },
   {
     when: "2026",
     mark: "H",
     title: "HAVELSAN",
-    text: "I was an Artificial Intelligence / Image Processing intern at HAVELSAN (July – August 2026, Ankara). I worked on off-road image and video segmentation, and built and evaluated SAM and SegFormer model pipelines on different datasets.",
+    text: "I was an Artificial Intelligence / Computer Vision intern at HAVELSAN (July – August 2026, Ankara). I worked on off-road image and video segmentation, and built and evaluated SAM and SegFormer model pipelines on different datasets.",
     stack: "Python · PyTorch · OpenCV · Hugging Face Transformers",
   },
   {
