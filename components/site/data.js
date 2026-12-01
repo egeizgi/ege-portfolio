@@ -3,57 +3,59 @@
 
 export const PROFILE = {
   name: "Ege İzgi",
-  initials: "Eİ",
   tagline: "Computer engineering student working on AI, computer vision and data.",
-  school: "Başkent University",
-  department: "Computer Engineering",
-  year: "3rd year",
   location: "Ankara, Türkiye",
   email: "egeizgi10@gmail.com",
   github: "https://github.com/egeizgi",
   githubHandle: "egeizgi",
 };
 
-// Timeline: newest first.
-export const TIMELINE = [
+export const BIO =
+  "I'm a 3rd-year Computer Engineering student at Başkent University. I've interned at HAVELSAN, working on off-road image and video segmentation, and at Sisoft, working on RAG systems and semantic search. I build low-level tools in C and data and machine learning projects in Python.";
+
+// Newest first.
+export const EXPERIENCE = [
   {
-    when: "now",
-    mark: "B",
-    title: "Başkent University",
-    text: "I'm a 3rd-year Computer Engineering undergraduate at Başkent University. I build low-level tools in C and data and machine learning projects in Python.",
+    when: "Jul – Aug 2026",
+    role: "Artificial Intelligence / Image Processing Intern",
+    org: "HAVELSAN",
+    location: "Ankara",
+    text: "Worked on off-road image and video segmentation. Built and evaluated SAM and SegFormer model pipelines on different datasets.",
+    stack: ["Python", "PyTorch", "OpenCV", "Hugging Face Transformers"],
   },
   {
-    when: "2026",
-    mark: "H",
-    title: "HAVELSAN",
-    text: "I was an Artificial Intelligence / Image Processing intern at HAVELSAN (July – August 2026, Ankara). I worked on off-road image and video segmentation, and built and evaluated SAM and SegFormer model pipelines on different datasets.",
-    stack: "Python · PyTorch · OpenCV · Hugging Face Transformers",
-  },
-  {
-    when: "2025 – 2026",
-    mark: "S",
-    title: "Sisoft Healthcare Information Systems",
-    text: "I was an AI/ML intern at Sisoft Healthcare Information Systems (November 2025 – June 2026, Ankara). I performed data analysis and exploration processes, conducted experiments on RAG systems, and worked on semantic search algorithms using FAISS and ChromaDB.",
-    stack: "Python · NLP · RAG · FAISS · ChromaDB",
+    when: "Nov 2025 – Jun 2026",
+    role: "AI/ML Intern",
+    org: "Sisoft Healthcare Information Systems",
+    location: "Ankara",
+    text: "Performed data analysis and exploration processes, conducted experiments on RAG systems, and worked on semantic search algorithms using FAISS and ChromaDB.",
+    stack: ["Python", "NLP", "RAG", "FAISS", "ChromaDB"],
   },
 ];
 
-export const BIO =
-  "Ege İzgi is a Computer Engineering student at Başkent University. Ege has interned at HAVELSAN, working on off-road image and video segmentation, and at Sisoft, working on RAG systems and semantic search. Ege's main interests are artificial intelligence, machine learning and data science.";
+export const EDUCATION = [
+  {
+    when: "Present",
+    role: "B.Sc. in Computer Engineering",
+    org: "Başkent University",
+    location: "Ankara",
+    text: "3rd year.",
+  },
+];
 
 export const SKILLS = [
   { group: "Languages", items: ["C", "Python", "JavaScript"] },
-  { group: "Deep learning & computer vision", items: ["PyTorch", "Hugging Face Transformers", "OpenCV", "SAM", "SegFormer"] },
-  { group: "NLP & semantic search", items: ["RAG", "FAISS", "ChromaDB"] },
+  { group: "Deep learning & vision", items: ["PyTorch", "Hugging Face Transformers", "OpenCV", "SAM", "SegFormer"] },
+  { group: "NLP & search", items: ["RAG", "FAISS", "ChromaDB"] },
   { group: "Tools", items: ["Git", "GitHub"] },
 ];
 
 // Certificates: newest first. Never put the PDFs on the site (they contain a national ID number).
 export const CERTIFICATES = [
   {
+    when: "Nov 2026",
     title: "Artificial Intelligence Based Machine Learning and Basic Algorithms Training",
     issuer: "Ege University Continuing Education Centre (EGESEM)",
-    date: "November 2026",
     details: "16 hours · exam grade 90",
     topics:
       "Clustering approaches (hierarchical, partitional, density-based), Naive Bayes, k-nearest neighbours, support vector machines, logistic regression, decision trees, principal component analysis and performance metrics; hands-on work with WEKA, ACCORD.NET and Python.",
