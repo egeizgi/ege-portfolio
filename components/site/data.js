@@ -18,20 +18,20 @@ export const PROFILE = {
 export const TIMELINE = [
   {
     when: "now",
-    mark: "B",
+    logo: "/logos/baskent.png",
     title: "Başkent University",
     text: "I'm a 3rd-year Computer Engineering undergraduate at Başkent University. I build deep learning, machine learning and computer vision projects in Python.",
   },
   {
     when: "2026",
-    mark: "H",
+    logo: "/logos/havelsan.png",
     title: "HAVELSAN",
     text: "I was an Artificial Intelligence / Computer Vision intern at HAVELSAN (July – August 2026, Ankara). I worked on off-road image and video segmentation, and built and evaluated SAM and SegFormer model pipelines on different datasets.",
     stack: "Python · PyTorch · OpenCV · Hugging Face Transformers",
   },
   {
     when: "2025 – 2026",
-    mark: "S",
+    logo: "/logos/sisoft.png",
     title: "Sisoft Healthcare Information Systems",
     text: "I was an AI/ML intern at Sisoft Healthcare Information Systems (November 2025 – June 2026, Ankara). I performed data analysis and exploration processes, conducted experiments on RAG systems, and worked on semantic search algorithms using FAISS and ChromaDB.",
     stack: "Python · NLP · RAG · FAISS · ChromaDB",

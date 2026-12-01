@@ -61,9 +61,7 @@ export default function Home() {
               <div className="timespan">{entry.when}</div>
               <div className="ico">
                 <div className="entry-dot" />
-                <div className="mark" aria-hidden="true">
-                  {entry.mark}
-                </div>
+                <img className="mark" src={entry.logo} alt={`${entry.title} logo`} width="60" height="60" />
               </div>
               <div className="desc">
                 <p>{entry.text}</p>
