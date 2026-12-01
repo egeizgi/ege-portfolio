@@ -1,84 +1,64 @@
-// Sitenin tüm içeriği tek yerde. Sayfalar buradan okur.
+// Sitenin tüm içeriği tek yerde. Sayfa buradan okur.
+// Not: Sadece gerçek, Ege'nin verdiği bilgiler. Tahmin/yer tutucu içerik eklemeyin.
 
 export const PROFILE = {
   name: "Ege İzgi",
   initials: "Eİ",
-  title: "Bilgisayar Mühendisliği Öğrencisi",
+  tagline: "Bilgisayar mühendisliği öğrencisiyim; yapay zeka, görüntü işleme ve veriyle uğraşıyorum.",
   school: "Başkent Üniversitesi",
   department: "Bilgisayar Mühendisliği",
   year: "3. sınıf",
   location: "Ankara, Türkiye",
-  timezone: "Europe/Istanbul (GMT+3)",
   email: "egeizgi10@gmail.com",
   github: "https://github.com/egeizgi",
   githubHandle: "egeizgi",
-  bio:
-    "Başkent Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Büyük bir merak ve istekle alanımda kendimi geliştirmeye çalışıyorum. C ile düşük seviye araçlar, Python ile veri/ML projeleri geliştiriyorum.",
-  about:
-    "Teknoloji ve yazılım dünyasındaki yenilikleri takip etmeyi seviyorum. Kod dışında basketbol oynuyor ve muay thai yapıyorum.",
 };
 
-export const NAV = [
-  { href: "/", label: "Ana Sayfa" },
-  { href: "/ozgecmis", label: "Özgeçmiş" },
-  { href: "/iletisim", label: "İletişim" },
-];
-
-export const EXPERIENCE = [
+// Zaman çizelgesi: en yeni en üstte.
+export const TIMELINE = [
   {
-    company: "HAVELSAN",
-    role: "Stajyer – Yapay Zeka / Görüntü İşleme",
-    period: "Tem 2026 — Ağu 2026",
-    duration: "2 ay",
-    location: "Ankara · Yerinde",
-    bullets: [
-      "Off-road resim ve video segmentasyonu yaptım.",
-      "Farklı veri setleri üzerinde model (SAM, SegFormer) pipeline'ları kurdum ve değerlendirdim.",
-    ],
-    tags: ["Python", "PyTorch", "OpenCV", "Hugging Face Transformers", "Bilgisayarla Görme", "Deep Learning"],
+    when: "şimdi",
+    mark: "B",
+    title: "Başkent Üniversitesi",
+    text: "Başkent Üniversitesi'nde Bilgisayar Mühendisliği lisans öğrencisiyim (3. sınıf). C ile düşük seviye araçlar, Python ile veri ve makine öğrenmesi projeleri geliştiriyorum.",
   },
   {
-    company: "Sisoft Healthcare Information Systems",
-    role: "AI/ML Stajyeri",
-    period: "Kas 2025 — Haz 2026",
-    duration: "8 ay",
-    location: "Ankara · Yerinde",
-    bullets: [
-      "Veri analizi ve keşifsel veri analizi süreçlerini yürüttüm.",
-      "RAG sistemleri üzerine deneyler yaptım.",
-      "FAISS ve ChromaDB ile semantik arama algoritmaları üzerinde çalıştım.",
-    ],
-    tags: ["Python", "NLP", "RAG", "FAISS", "ChromaDB"],
+    when: "2026",
+    mark: "H",
+    title: "HAVELSAN",
+    text: "HAVELSAN'da Yapay Zeka / Görüntü İşleme stajyeri olarak çalıştım (Temmuz – Ağustos 2026, Ankara). Off-road resim ve video segmentasyonu yaptım; farklı veri setleri üzerinde SAM ve SegFormer model pipeline'ları kurup değerlendirdim.",
+    stack: "Python · PyTorch · OpenCV · Hugging Face Transformers",
+  },
+  {
+    when: "2025 – 2026",
+    mark: "S",
+    title: "Sisoft Healthcare Information Systems",
+    text: "Sisoft Healthcare Information Systems'te AI/ML stajyeri olarak çalıştım (Kasım 2025 – Haziran 2026, Ankara). Veri analizi ve keşifsel veri analizi süreçlerini yürüttüm, RAG sistemleri üzerine deneyler yaptım ve FAISS ile ChromaDB kullanarak semantik arama algoritmaları üzerinde çalıştım.",
+    stack: "Python · NLP · RAG · FAISS · ChromaDB",
   },
 ];
 
-export const FOCUS_AREAS = [
-  {
-    icon: "neurology",
-    title: "Yapay Zeka",
-    text: "Görüntü segmentasyonu (SAM, SegFormer) ve RAG tabanlı semantik arama gibi alanlarda stajlarda edindiğim deneyimi derinleştirmek.",
-    tags: ["#ComputerVision", "#NLP"],
-  },
-  {
-    icon: "monitoring",
-    title: "Veri Bilimi & ML",
-    text: "Python ile veri işleme, analiz ve makine öğrenmesi projeleri; modelleri anlamaya ve doğru değerlendirmeye odaklı.",
-    tags: ["#Python", "#ML"],
-  },
-  {
-    icon: "memory",
-    title: "Düşük Seviye Programlama",
-    text: "C ile bellek ve performansın önemli olduğu araçlar; bilgisayarın altında ne olduğunu anlamaya yönelik çalışmalar.",
-    tags: ["#C", "#Systems"],
-  },
-];
+export const BIO =
+  "Ege İzgi, Başkent Üniversitesi'nde Bilgisayar Mühendisliği öğrencisidir. HAVELSAN'da off-road görüntü ve video segmentasyonu, Sisoft'ta ise RAG sistemleri ve semantik arama üzerine staj yapmıştır. İlgi alanları yapay zeka, makine öğrenmesi ve veri bilimidir.";
 
 export const SKILLS = [
-  { group: "Programlama Dilleri", items: ["C", "Python", "JavaScript"], strong: ["C", "Python"] },
-  { group: "Derin Öğrenme & Görüntü İşleme", items: ["PyTorch", "Hugging Face Transformers", "OpenCV", "SAM", "SegFormer"], strong: ["PyTorch"] },
-  { group: "NLP & Semantik Arama", items: ["RAG", "FAISS", "ChromaDB"], strong: ["RAG"] },
-  { group: "Araçlar", items: ["Git", "GitHub"], strong: [] },
+  { group: "Diller", items: ["C", "Python", "JavaScript"] },
+  { group: "Derin öğrenme & görüntü işleme", items: ["PyTorch", "Hugging Face Transformers", "OpenCV", "SAM", "SegFormer"] },
+  { group: "NLP & semantik arama", items: ["RAG", "FAISS", "ChromaDB"] },
+  { group: "Araçlar", items: ["Git", "GitHub"] },
 ];
 
-export const INTERESTS = ["Yapay Zeka", "Makine Öğrenmesi", "Veri Bilimi"];
-export const HOBBIES = ["Basketbol", "Muay Thai", "Teknoloji takibi"];
+// Sertifikalar: en yeni en üstte. PDF'leri siteye koymayın (TC kimlik no içeriyorlar).
+export const CERTIFICATES = [
+  {
+    title: "Yapay Zeka Temelli Makine Öğrenmesi ve Temel Algoritmalar Eğitimi",
+    issuer: "Ege Üniversitesi Sürekli Eğitim Merkezi (EGESEM)",
+    date: "Kasım 2026",
+    details: "16 saat · sınav notu 90",
+    topics:
+      "Kümeleme yaklaşımları (hiyerarşik, bölümleyici, yoğunluk tabanlı), Naive Bayes, k-en yakın komşu, destek vektör makineleri, lojistik regresyon, karar ağaçları, temel bileşenler analizi ve performans ölçütleri; WEKA, ACCORD.NET ve Python ile uygulama.",
+  },
+];
+
+export const INTERESTS =["yapay zeka", "makine öğrenmesi", "veri bilimi"];
+export const HOBBIES = ["basketbol", "muay thai"];
