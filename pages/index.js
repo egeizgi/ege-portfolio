@@ -45,7 +45,7 @@ export default function Home() {
             <a href={PROFILE.github} target="_blank" rel="noopener noreferrer" title="GitHub" className="iico">
               <GithubIcon />
             </a>
-            <a href={`mailto:${PROFILE.email}`} title="E-posta" className="iico">
+            <a href={`mailto:${PROFILE.email}`} title="Email" className="iico">
               <MailIcon />
             </a>
           </div>
@@ -74,12 +74,12 @@ export default function Home() {
         </section>
 
         <section className="container">
-          <div className="ctitle">hakkımda</div>
+          <div className="ctitle">About</div>
           <p>{BIO}</p>
         </section>
 
         <section className="container">
-          <div className="ctitle">yetkinlikler</div>
+          <div className="ctitle">Skills</div>
           <ul className="nodot">
             {SKILLS.map((s) => (
               <li key={s.group}>
@@ -90,26 +90,27 @@ export default function Home() {
         </section>
 
         <section className="container">
-          <div className="ctitle">ilgi alanları</div>
+          <div className="ctitle">Interests</div>
           <p>
-            En çok {INTERESTS.slice(0, -1).join(", ")} ve {INTERESTS[INTERESTS.length - 1]} ile ilgileniyorum. Teknoloji ve
-            yazılım dünyasındaki yenilikleri takip etmeyi seviyorum. Kod dışında {HOBBIES.join(" ve ")} yapıyorum.
+            I'm most interested in {INTERESTS.slice(0, -1).join(", ")} and {INTERESTS[INTERESTS.length - 1]}. I enjoy keeping
+            up with what's new in technology and software. Outside of code, I play {HOBBIES[0]} and train {HOBBIES[1]}.
           </p>
         </section>
 
         <section className="container">
-          <div className="ctitle">iletişim</div>
+          <div className="ctitle">Contact</div>
           <p>
-            Bana en kolay <a href={`mailto:${PROFILE.email}`}>{PROFILE.email}</a> adresinden ulaşabilirsin. Kodlarımı{" "}
+            The easiest way to reach me is by email at <a href={`mailto:${PROFILE.email}`}>{PROFILE.email}</a>. I share my
+            code on{" "}
             <a href={PROFILE.github} target="_blank" rel="noopener noreferrer">
               GitHub
             </a>
-            'da paylaşıyorum. {PROFILE.location}.
+            . Based in {PROFILE.location}.
           </p>
         </section>
 
         <section className="container">
-          <div className="ctitle">sertifikalar</div>
+          <div className="ctitle">Certificates</div>
           {CERTIFICATES.map((c) => (
             <div key={c.title} className="pub">
               <div className="pub-title">{c.title}</div>{" "}

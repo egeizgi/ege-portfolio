@@ -1,64 +1,64 @@
-// Sitenin tüm içeriği tek yerde. Sayfa buradan okur.
-// Not: Sadece gerçek, Ege'nin verdiği bilgiler. Tahmin/yer tutucu içerik eklemeyin.
+// All site content lives here; the page reads from this file.
+// Only real information provided by Ege. Do not add guessed or placeholder content.
 
 export const PROFILE = {
   name: "Ege İzgi",
   initials: "Eİ",
-  tagline: "Bilgisayar mühendisliği öğrencisiyim; yapay zeka, görüntü işleme ve veriyle uğraşıyorum.",
-  school: "Başkent Üniversitesi",
-  department: "Bilgisayar Mühendisliği",
-  year: "3. sınıf",
+  tagline: "Computer engineering student working on AI, computer vision and data.",
+  school: "Başkent University",
+  department: "Computer Engineering",
+  year: "3rd year",
   location: "Ankara, Türkiye",
   email: "egeizgi10@gmail.com",
   github: "https://github.com/egeizgi",
   githubHandle: "egeizgi",
 };
 
-// Zaman çizelgesi: en yeni en üstte.
+// Timeline: newest first.
 export const TIMELINE = [
   {
-    when: "şimdi",
+    when: "now",
     mark: "B",
-    title: "Başkent Üniversitesi",
-    text: "Başkent Üniversitesi'nde Bilgisayar Mühendisliği lisans öğrencisiyim (3. sınıf). C ile düşük seviye araçlar, Python ile veri ve makine öğrenmesi projeleri geliştiriyorum.",
+    title: "Başkent University",
+    text: "I'm a 3rd-year Computer Engineering undergraduate at Başkent University. I build low-level tools in C and data and machine learning projects in Python.",
   },
   {
     when: "2026",
     mark: "H",
     title: "HAVELSAN",
-    text: "HAVELSAN'da Yapay Zeka / Görüntü İşleme stajyeri olarak çalıştım (Temmuz – Ağustos 2026, Ankara). Off-road resim ve video segmentasyonu yaptım; farklı veri setleri üzerinde SAM ve SegFormer model pipeline'ları kurup değerlendirdim.",
+    text: "I was an Artificial Intelligence / Image Processing intern at HAVELSAN (July – August 2026, Ankara). I worked on off-road image and video segmentation, and built and evaluated SAM and SegFormer model pipelines on different datasets.",
     stack: "Python · PyTorch · OpenCV · Hugging Face Transformers",
   },
   {
     when: "2025 – 2026",
     mark: "S",
     title: "Sisoft Healthcare Information Systems",
-    text: "Sisoft Healthcare Information Systems'te AI/ML stajyeri olarak çalıştım (Kasım 2025 – Haziran 2026, Ankara). Veri analizi ve keşifsel veri analizi süreçlerini yürüttüm, RAG sistemleri üzerine deneyler yaptım ve FAISS ile ChromaDB kullanarak semantik arama algoritmaları üzerinde çalıştım.",
+    text: "I was an AI/ML intern at Sisoft Healthcare Information Systems (November 2025 – June 2026, Ankara). I performed data analysis and exploration processes, conducted experiments on RAG systems, and worked on semantic search algorithms using FAISS and ChromaDB.",
     stack: "Python · NLP · RAG · FAISS · ChromaDB",
   },
 ];
 
 export const BIO =
-  "Ege İzgi, Başkent Üniversitesi'nde Bilgisayar Mühendisliği öğrencisidir. HAVELSAN'da off-road görüntü ve video segmentasyonu, Sisoft'ta ise RAG sistemleri ve semantik arama üzerine staj yapmıştır. İlgi alanları yapay zeka, makine öğrenmesi ve veri bilimidir.";
+  "Ege İzgi is a Computer Engineering student at Başkent University. Ege has interned at HAVELSAN, working on off-road image and video segmentation, and at Sisoft, working on RAG systems and semantic search. Ege's main interests are artificial intelligence, machine learning and data science.";
 
 export const SKILLS = [
-  { group: "Diller", items: ["C", "Python", "JavaScript"] },
-  { group: "Derin öğrenme & görüntü işleme", items: ["PyTorch", "Hugging Face Transformers", "OpenCV", "SAM", "SegFormer"] },
-  { group: "NLP & semantik arama", items: ["RAG", "FAISS", "ChromaDB"] },
-  { group: "Araçlar", items: ["Git", "GitHub"] },
+  { group: "Languages", items: ["C", "Python", "JavaScript"] },
+  { group: "Deep learning & computer vision", items: ["PyTorch", "Hugging Face Transformers", "OpenCV", "SAM", "SegFormer"] },
+  { group: "NLP & semantic search", items: ["RAG", "FAISS", "ChromaDB"] },
+  { group: "Tools", items: ["Git", "GitHub"] },
 ];
 
-// Sertifikalar: en yeni en üstte. PDF'leri siteye koymayın (TC kimlik no içeriyorlar).
+// Certificates: newest first. Never put the PDFs on the site (they contain a national ID number).
 export const CERTIFICATES = [
   {
-    title: "Yapay Zeka Temelli Makine Öğrenmesi ve Temel Algoritmalar Eğitimi",
-    issuer: "Ege Üniversitesi Sürekli Eğitim Merkezi (EGESEM)",
-    date: "Kasım 2026",
-    details: "16 saat · sınav notu 90",
+    title: "Artificial Intelligence Based Machine Learning and Basic Algorithms Training",
+    issuer: "Ege University Continuing Education Centre (EGESEM)",
+    date: "November 2026",
+    details: "16 hours · exam grade 90",
     topics:
-      "Kümeleme yaklaşımları (hiyerarşik, bölümleyici, yoğunluk tabanlı), Naive Bayes, k-en yakın komşu, destek vektör makineleri, lojistik regresyon, karar ağaçları, temel bileşenler analizi ve performans ölçütleri; WEKA, ACCORD.NET ve Python ile uygulama.",
+      "Clustering approaches (hierarchical, partitional, density-based), Naive Bayes, k-nearest neighbours, support vector machines, logistic regression, decision trees, principal component analysis and performance metrics; hands-on work with WEKA, ACCORD.NET and Python.",
   },
 ];
 
-export const INTERESTS =["yapay zeka", "makine öğrenmesi", "veri bilimi"];
-export const HOBBIES = ["basketbol", "muay thai"];
+export const INTERESTS = ["artificial intelligence", "machine learning", "data science"];
+export const HOBBIES = ["basketball", "muay thai"];
